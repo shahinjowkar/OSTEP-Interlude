@@ -1,0 +1,1 @@
+stdout is closed where am I writing to
